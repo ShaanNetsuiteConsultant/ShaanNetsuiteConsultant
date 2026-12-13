@@ -32,31 +32,31 @@
 <text class="sans" x="40" y="54" font-size="26" font-weight="800" fill="#eef1fb">E-invoicing, as it runs</text>
 <text class="sans" x="40" y="82" font-size="15.5" fill="#aab3d6">India GST through Taxilla, including the failure and retry path. Simulated run with sample data.</text>
 <g transform="translate(40,104)"><rect width="270" height="44" rx="10" fill="#121d45" stroke="#26346b"/>
-<rect style="animation:st0 15.0s linear infinite" x="12" y="10" width="246" height="5" rx="2.5" fill="#26346b"/>
+<rect style="animation:st0 15.0s linear infinite" x="12" y="10" width="246" height="5" rx="2.5" fill="#5fd68a"/>
 <text class="sans" x="14" y="34" font-size="15" font-weight="700" fill="#eef1fb">Pending</text></g>
 <g transform="translate(326,104)"><rect width="270" height="44" rx="10" fill="#121d45" stroke="#26346b"/>
-<rect style="animation:st1 15.0s linear infinite" x="12" y="10" width="246" height="5" rx="2.5" fill="#26346b"/>
+<rect style="animation:st1 15.0s linear infinite" x="12" y="10" width="246" height="5" rx="2.5" fill="#5fd68a"/>
 <text class="sans" x="14" y="34" font-size="15" font-weight="700" fill="#eef1fb">Validated</text></g>
 <g transform="translate(612,104)"><rect width="270" height="44" rx="10" fill="#121d45" stroke="#26346b"/>
-<rect style="animation:st2 15.0s linear infinite" x="12" y="10" width="246" height="5" rx="2.5" fill="#26346b"/>
+<rect style="animation:st2 15.0s linear infinite" x="12" y="10" width="246" height="5" rx="2.5" fill="#5fd68a"/>
 <text class="sans" x="14" y="34" font-size="15" font-weight="700" fill="#eef1fb">IRN generated</text></g>
 <g transform="translate(898,104)"><rect width="270" height="44" rx="10" fill="#121d45" stroke="#26346b"/>
-<rect style="animation:st3 15.0s linear infinite" x="12" y="10" width="246" height="5" rx="2.5" fill="#26346b"/>
+<rect style="animation:st3 15.0s linear infinite" x="12" y="10" width="246" height="5" rx="2.5" fill="#5fd68a"/>
 <text class="sans" x="14" y="34" font-size="15" font-weight="700" fill="#eef1fb">QR on PDF</text></g>
 <g transform="translate(40,166)"><rect width="1120" height="260" rx="12" fill="#070d24" stroke="#26346b"/>
 <path d="M0,12 a12,12 0 0 1 12,-12 h1096 a12,12 0 0 1 12,12 v22 h-1120 z" fill="#0a1230"/>
 <text class="mono" x="16" y="22" font-size="13" fill="#aab3d6">netsuite → taxilla → IRP</text>
 <text class="mono" x="1104" y="22" font-size="12.5" fill="#8b97ff" text-anchor="end">SIMULATED · sample data</text>
-<g style="animation:lg0 15.0s ease-out infinite;opacity:0"><text class="mono" x="16" y="54.0" font-size="14"><tspan fill="#4a5689">05:12:04</tspan><tspan dx="14" fill="#eef1fb">Invoice INV/26-27/7710 saved in NetSuite, status Pending</tspan></text></g>
-<g style="animation:lg1 15.0s ease-out infinite;opacity:0"><text class="mono" x="16" y="73.5" font-size="14"><tspan fill="#4a5689">05:12:05</tspan><tspan dx="14" fill="#8b97ff">Built e-invoice JSON, schema 1.1, 3 lines, HSN mapped</tspan></text></g>
-<g style="animation:lg2 15.0s ease-out infinite;opacity:0"><text class="mono" x="16" y="93.0" font-size="14"><tspan fill="#4a5689">05:12:06</tspan><tspan dx="14" fill="#5fd68a">Validated GSTIN, HSN codes and tax totals</tspan></text></g>
-<g style="animation:lg3 15.0s ease-out infinite;opacity:0"><text class="mono" x="16" y="112.5" font-size="14"><tspan fill="#4a5689">05:12:07</tspan><tspan dx="14" fill="#8b97ff">POST to IRP through Taxilla GSP</tspan></text></g>
-<g style="animation:lg4 15.0s ease-out infinite;opacity:0"><text class="mono" x="16" y="132.0" font-size="14"><tspan fill="#4a5689">05:12:08</tspan><tspan dx="14" fill="#ff7a66">IRP error 2150: Duplicate IRN</tspan></text></g>
-<g style="animation:lg5 15.0s ease-out infinite;opacity:0"><text class="mono" x="16" y="151.5" font-size="14"><tspan fill="#4a5689">05:12:08</tspan><tspan dx="14" fill="#eef1fb">Logged to customrecord_script_error_log</tspan></text></g>
-<g style="animation:lg6 15.0s ease-out infinite;opacity:0"><text class="mono" x="16" y="171.0" font-size="14"><tspan fill="#4a5689">05:12:09</tspan><tspan dx="14" fill="#8b97ff">Fetching existing IRN by document number</tspan></text></g>
-<g style="animation:lg7 15.0s ease-out infinite;opacity:0"><text class="mono" x="16" y="190.5" font-size="14"><tspan fill="#4a5689">05:12:10</tspan><tspan dx="14" fill="#5fd68a">IRN received, acknowledgement 112410005678912</tspan></text></g>
-<g style="animation:lg8 15.0s ease-out infinite;opacity:0"><text class="mono" x="16" y="210.0" font-size="14"><tspan fill="#4a5689">05:12:11</tspan><tspan dx="14" fill="#eef1fb">IRN, ack number and signed QR saved on the invoice</tspan></text></g>
-<g style="animation:lg9 15.0s ease-out infinite;opacity:0"><text class="mono" x="16" y="229.5" font-size="14"><tspan fill="#4a5689">05:12:12</tspan><tspan dx="14" fill="#5fd68a">Advanced PDF regenerated with QR code ✓</tspan></text></g>
+<g style="animation:lg0 15.0s ease-out infinite"><text class="mono" x="16" y="54.0" font-size="14"><tspan fill="#4a5689">05:12:04</tspan><tspan dx="14" fill="#eef1fb">Invoice INV/26-27/7710 saved in NetSuite, status Pending</tspan></text></g>
+<g style="animation:lg1 15.0s ease-out infinite"><text class="mono" x="16" y="73.5" font-size="14"><tspan fill="#4a5689">05:12:05</tspan><tspan dx="14" fill="#8b97ff">Built e-invoice JSON, schema 1.1, 3 lines, HSN mapped</tspan></text></g>
+<g style="animation:lg2 15.0s ease-out infinite"><text class="mono" x="16" y="93.0" font-size="14"><tspan fill="#4a5689">05:12:06</tspan><tspan dx="14" fill="#5fd68a">Validated GSTIN, HSN codes and tax totals</tspan></text></g>
+<g style="animation:lg3 15.0s ease-out infinite"><text class="mono" x="16" y="112.5" font-size="14"><tspan fill="#4a5689">05:12:07</tspan><tspan dx="14" fill="#8b97ff">POST to IRP through Taxilla GSP</tspan></text></g>
+<g style="animation:lg4 15.0s ease-out infinite"><text class="mono" x="16" y="132.0" font-size="14"><tspan fill="#4a5689">05:12:08</tspan><tspan dx="14" fill="#ff7a66">IRP error 2150: Duplicate IRN</tspan></text></g>
+<g style="animation:lg5 15.0s ease-out infinite"><text class="mono" x="16" y="151.5" font-size="14"><tspan fill="#4a5689">05:12:08</tspan><tspan dx="14" fill="#eef1fb">Logged to customrecord_script_error_log</tspan></text></g>
+<g style="animation:lg6 15.0s ease-out infinite"><text class="mono" x="16" y="171.0" font-size="14"><tspan fill="#4a5689">05:12:09</tspan><tspan dx="14" fill="#8b97ff">Fetching existing IRN by document number</tspan></text></g>
+<g style="animation:lg7 15.0s ease-out infinite"><text class="mono" x="16" y="190.5" font-size="14"><tspan fill="#4a5689">05:12:10</tspan><tspan dx="14" fill="#5fd68a">IRN received, acknowledgement 112410005678912</tspan></text></g>
+<g style="animation:lg8 15.0s ease-out infinite"><text class="mono" x="16" y="210.0" font-size="14"><tspan fill="#4a5689">05:12:11</tspan><tspan dx="14" fill="#eef1fb">IRN, ack number and signed QR saved on the invoice</tspan></text></g>
+<g style="animation:lg9 15.0s ease-out infinite"><text class="mono" x="16" y="229.5" font-size="14"><tspan fill="#4a5689">05:12:12</tspan><tspan dx="14" fill="#5fd68a">Advanced PDF regenerated with QR code ✓</tspan></text></g>
 <rect class="cur" x="16" y="236.0" width="9" height="16" fill="#4fc1c6"/>
 </g>
 <rect y="447" width="1200" height="5" fill="url(#bar)"/>
