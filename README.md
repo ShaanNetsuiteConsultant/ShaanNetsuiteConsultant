@@ -15,7 +15,7 @@
 
 I implement NetSuite and build customizations and integrations that take manual steps out of **Order-to-Cash**, **Procure-to-Pay** and **Record-to-Report** and keep companies **tax compliant**. I work as an Associate Consultant in an Oracle NetSuite practice in Gurugram, India, taking work from BRD to solution design, SuiteScript build, SDF deployment, UAT and go-live.
 
-- **Implementation:** Tally to NetSuite migration, Record-to-Report (R2R) setup, data migration and CSV imports
+- **Implementation:** Tally to NetSuite for manufacturing, healthcare, finance and CRM clients, Record-to-Report (R2R) setup, data migration and CSV imports
 - **SuiteScript 2.x / 2.1:** Suitelet, RESTlet, Map/Reduce, User Event, Client Script, SuiteFlow, SDF
 - **Integrations:** Salesforce ↔ NetSuite Order-to-Cash, Celigo, REST and SOAP APIs, OAuth 2.0 and TBA
 - **Tax compliance:** India GST e-invoicing through Taxilla (IRN, signed QR, GSTR-2B) and UAE e-invoicing in PINT AE
@@ -27,7 +27,7 @@ I implement NetSuite and build customizations and integrations that take manual 
 
 | Project | What it does | Built with |
 |---|---|---|
-| **Tally → NetSuite implementation (R2R)** | Moved a company's accounting from Tally to NetSuite: data migration and the Record-to-Report cycle set up in NetSuite | NetSuite implementation, Data Migration, CSV Import |
+| **Tally → NetSuite implementation (R2R)** | Moved small and mid-size clients in manufacturing, healthcare, finance and CRM off Tally: migrated opening balances, customers, vendors and open invoices, set up Record-to-Report, and went live on time | NetSuite implementation, Data Migration, CSV Import |
 | **Salesforce → NetSuite O2C integration** | Turns Salesforce Opportunities into NetSuite Sales Orders with no duplicate customers or items | RESTlet, Map/Reduce, OAuth 2.0 |
 | **Email-based PO approval** | Lets executives approve purchase orders from a one-time, expiring email link, no NetSuite license needed | Suitelet, N/crypto, Advanced PDF |
 | **Custom procurement module** | Lets occasional requesters raise purchase requests without a full NetSuite license | Suitelet, Client Script, Workflows |
