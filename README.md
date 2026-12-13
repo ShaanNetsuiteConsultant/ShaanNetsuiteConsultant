@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Open%20to-On--site%20%C2%B7%20Hybrid%20%C2%B7%20Remote-5fd68a?style=for-the-badge" alt="Open to on-site, hybrid and remote roles">
 </p>
 
-<img src="./stats.svg" width="100%" alt="3.5+ years on Oracle NetSuite, 7 production projects, 4 Oracle NetSuite certifications, e-invoicing in India and the UAE">
+<img src="./stats.svg" width="100%" alt="4+ years on Oracle NetSuite, 7 production projects, 4 Oracle NetSuite certifications, e-invoicing in India and the UAE">
 
 ### About me
 
