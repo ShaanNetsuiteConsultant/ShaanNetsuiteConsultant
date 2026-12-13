@@ -18,7 +18,7 @@ I implement NetSuite and build customizations and integrations that take manual 
 - **Implementation:** Tally to NetSuite for manufacturing, healthcare, finance and CRM clients, Record-to-Report (R2R) setup, data migration and CSV imports
 - **SuiteScript 2.x / 2.1:** Suitelet, RESTlet, Map/Reduce, User Event, Client Script, SuiteFlow, SDF
 - **Integrations:** Salesforce ↔ NetSuite Order-to-Cash, Celigo, REST and SOAP APIs, OAuth 2.0 and TBA
-- **Tax compliance:** India GST e-invoicing through Taxilla (IRN, signed QR, GSTR-2B) and UAE e-invoicing in PINT AE
+- **Tax compliance:** India GST through Taxilla (e-invoicing with IRN and signed QR, GSTR-1, GSTR-2B with ITC, GSTR-3B, PR vs IMS) and UAE e-invoicing in PINT AE
 - **AI for ERP:** tools built with MCP, RAG, LangChain and LangGraph
 
 <img src="./flow.svg" width="100%" alt="Animated map of the Order to Cash and Procure to Pay steps Shantanu has automated in NetSuite">
@@ -31,7 +31,7 @@ I implement NetSuite and build customizations and integrations that take manual 
 | **Salesforce → NetSuite O2C integration** | Turns Salesforce Opportunities into NetSuite Sales Orders with no duplicate customers or items | RESTlet, Map/Reduce, OAuth 2.0 |
 | **Email-based PO approval** | Lets executives approve purchase orders from a one-time, expiring email link, no NetSuite license needed | Suitelet, N/crypto, Advanced PDF |
 | **Custom procurement module** | Lets occasional requesters raise purchase requests without a full NetSuite license | Suitelet, Client Script, Workflows |
-| **India GST e-invoicing** | Gets the IRN and signed QR from the IRP through Taxilla and prints them on the invoice | SuiteScript 2.1, N/https |
+| **India GST compliance via Taxilla** | Live and client-confirmed: e-invoices with IRN and signed QR, GSTR-1 filing files, GSTR-2B reconciliation with ITC claim, GSTR-3B reports and PR vs IMS reconciliation, all run from NetSuite | SuiteScript 2.1, N/https, Taxilla API |
 | **UAE e-invoicing** | Sends invoices as PINT AE through an Accredited Service Provider and tracks their status | UBL XML, REST APIs |
 | **Error logging framework** | Records script errors with transaction-level detail so support never has to re-run scripts | Custom Records, Saved Searches |
 
