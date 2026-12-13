@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="3.5+ years on Oracle NetSuite, 7 production projects, 4 Oracle NetSuite certifications, e-invoicing in India and the UAE.">
+<title>3.5+ years on Oracle NetSuite, 7 production projects, 4 Oracle NetSuite certifications, e-invoicing in India and the UAE.</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1433"/><stop offset="1" stop-color="#16225a"/></linearGradient>
+<radialGradient id="glow" cx="0.72" cy="0.25" r="0.65"><stop offset="0" stop-color="#3b4fd8" stop-opacity=".40"/><stop offset="1" stop-color="#3b4fd8" stop-opacity="0"/></radialGradient>
+<linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#4fc1c6"/><stop offset=".35" stop-color="#f7e463"/><stop offset=".7" stop-color="#8b97ff"/><stop offset="1" stop-color="#e8452c"/></linearGradient>
+<clipPath id="card"><rect width="1200" height="150" rx="18"/></clipPath>
+</defs>
+<style>
+.sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+.mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+@keyframes up{0%{opacity:0;transform:translateY(14px)}12%,100%{opacity:1;transform:none}}
+@keyframes sweep{0%{transform:translateX(-160px)}60%,100%{transform:translateX(420px)}}
+.tile{opacity:0;animation:up 9s cubic-bezier(.2,.8,.2,1) infinite} .sh{animation:sweep 4.5s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#card)">
+<rect width="1200" height="150" fill="url(#bg)"/>
+<rect width="1200" height="150" fill="url(#glow)"/>
+<g class="tile" style="animation-delay:0.0s"><g transform="translate(40,28)">
+<clipPath id="t0"><rect width="264" height="94" rx="12"/></clipPath>
+<linearGradient id="g0" x1="0" x2="1"><stop offset="0" stop-color="#4fc1c6" stop-opacity="0"/><stop offset=".5" stop-color="#4fc1c6" stop-opacity=".16"/><stop offset="1" stop-color="#4fc1c6" stop-opacity="0"/></linearGradient>
+<g clip-path="url(#t0)">
+<rect width="264" height="94" fill="#121d45"/>
+<rect class="sh" style="animation-delay:0.0s" x="0" width="120" height="94" fill="url(#g0)"/>
+<rect width="264" height="4" fill="#4fc1c6"/>
+</g>
+<rect width="264" height="94" rx="12" fill="none" stroke="#26346b"/>
+<text class="sans" x="20" y="56" font-size="40" font-weight="800" fill="#eef1fb">3.5+</text>
+<text class="sans" x="20" y="80" font-size="14.5" fill="#aab3d6">years on Oracle NetSuite</text>
+</g></g>
+<g class="tile" style="animation-delay:0.25s"><g transform="translate(324,28)">
+<clipPath id="t1"><rect width="264" height="94" rx="12"/></clipPath>
+<linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#f7e463" stop-opacity="0"/><stop offset=".5" stop-color="#f7e463" stop-opacity=".16"/><stop offset="1" stop-color="#f7e463" stop-opacity="0"/></linearGradient>
+<g clip-path="url(#t1)">
+<rect width="264" height="94" fill="#121d45"/>
+<rect class="sh" style="animation-delay:0.6s" x="0" width="120" height="94" fill="url(#g1)"/>
+<rect width="264" height="4" fill="#f7e463"/>
+</g>
+<rect width="264" height="94" rx="12" fill="none" stroke="#26346b"/>
+<text class="sans" x="20" y="56" font-size="40" font-weight="800" fill="#eef1fb">7</text>
+<text class="sans" x="20" y="80" font-size="14.5" fill="#aab3d6">production projects</text>
+</g></g>
+<g class="tile" style="animation-delay:0.5s"><g transform="translate(608,28)">
+<clipPath id="t2"><rect width="264" height="94" rx="12"/></clipPath>
+<linearGradient id="g2" x1="0" x2="1"><stop offset="0" stop-color="#8b97ff" stop-opacity="0"/><stop offset=".5" stop-color="#8b97ff" stop-opacity=".16"/><stop offset="1" stop-color="#8b97ff" stop-opacity="0"/></linearGradient>
+<g clip-path="url(#t2)">
+<rect width="264" height="94" fill="#121d45"/>
+<rect class="sh" style="animation-delay:1.2s" x="0" width="120" height="94" fill="url(#g2)"/>
+<rect width="264" height="4" fill="#8b97ff"/>
+</g>
+<rect width="264" height="94" rx="12" fill="none" stroke="#26346b"/>
+<text class="sans" x="20" y="56" font-size="40" font-weight="800" fill="#eef1fb">4</text>
+<text class="sans" x="20" y="80" font-size="14.5" fill="#aab3d6">Oracle NetSuite certifications</text>
+</g></g>
+<g class="tile" style="animation-delay:0.75s"><g transform="translate(892,28)">
+<clipPath id="t3"><rect width="264" height="94" rx="12"/></clipPath>
+<linearGradient id="g3" x1="0" x2="1"><stop offset="0" stop-color="#e8452c" stop-opacity="0"/><stop offset=".5" stop-color="#e8452c" stop-opacity=".16"/><stop offset="1" stop-color="#e8452c" stop-opacity="0"/></linearGradient>
+<g clip-path="url(#t3)">
+<rect width="264" height="94" fill="#121d45"/>
+<rect class="sh" style="animation-delay:1.7999999999999998s" x="0" width="120" height="94" fill="url(#g3)"/>
+<rect width="264" height="4" fill="#e8452c"/>
+</g>
+<rect width="264" height="94" rx="12" fill="none" stroke="#26346b"/>
+<text class="sans" x="20" y="56" font-size="40" font-weight="800" fill="#eef1fb">2</text>
+<text class="sans" x="20" y="80" font-size="14.5" fill="#aab3d6">e-invoicing countries: India, UAE</text>
+</g></g>
+<rect y="145" width="1200" height="5" fill="url(#bar)"/>
+</g>
+</svg>

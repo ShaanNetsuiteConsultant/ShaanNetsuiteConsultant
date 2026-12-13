@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-label="Animated map of Order to Cash and Procure to Pay steps that Shantanu automated in NetSuite.">
+<title>Animated map of Order to Cash and Procure to Pay steps that Shantanu automated in NetSuite.</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1433"/><stop offset="1" stop-color="#16225a"/></linearGradient>
+<radialGradient id="glow" cx="0.72" cy="0.25" r="0.65"><stop offset="0" stop-color="#3b4fd8" stop-opacity=".40"/><stop offset="1" stop-color="#3b4fd8" stop-opacity="0"/></radialGradient>
+<linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#4fc1c6"/><stop offset=".35" stop-color="#f7e463"/><stop offset=".7" stop-color="#8b97ff"/><stop offset="1" stop-color="#e8452c"/></linearGradient>
+<clipPath id="card"><rect width="1200" height="470" rx="18"/></clipPath>
+</defs>
+<style>
+.sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+.mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+@keyframes halo{0%,100%{opacity:0}}
+@keyframes tok{0.00%,12.00%{transform:translateX(0px)}20.00%,32.00%{transform:translateX(235px)}40.00%,52.00%{transform:translateX(470px)}60.00%,72.00%{transform:translateX(705px)}80.00%,92.00%{transform:translateX(940px)}92.00%{transform:translateX(940px);opacity:1}95.00%,100%{transform:translateX(940px);opacity:0}}
+@keyframes fill{0.00%,12.00%{transform:scaleX(0.0000);opacity:1}20.00%,32.00%{transform:scaleX(0.2500);opacity:1}40.00%,52.00%{transform:scaleX(0.5000);opacity:1}60.00%,72.00%{transform:scaleX(0.7500);opacity:1}80.00%,92.00%{transform:scaleX(1.0000);opacity:1}95.00%,100%{transform:scaleX(1);opacity:0}}
+.tok{animation:tok 12.0s cubic-bezier(.5,0,.3,1) infinite} .fill{transform-origin:130px 0;transform-box:view-box;animation:fill 12.0s cubic-bezier(.5,0,.3,1) infinite}
+@keyframes on0{0%,0.00%{opacity:0}1.00%,12.00%{opacity:1}14.00%,100%{opacity:0}}
+@keyframes doc0{0%,0.00%{opacity:0}0.00%,16.00%{opacity:1}16.50%,100%{opacity:0}}
+@keyframes on1{0%,19.50%{opacity:0}21.00%,32.00%{opacity:1}34.00%,100%{opacity:0}}
+@keyframes doc1{0%,19.50%{opacity:0}20.00%,36.00%{opacity:1}36.50%,100%{opacity:0}}
+@keyframes on2{0%,39.50%{opacity:0}41.00%,52.00%{opacity:1}54.00%,100%{opacity:0}}
+@keyframes doc2{0%,39.50%{opacity:0}40.00%,56.00%{opacity:1}56.50%,100%{opacity:0}}
+@keyframes on3{0%,59.50%{opacity:0}61.00%,72.00%{opacity:1}74.00%,100%{opacity:0}}
+@keyframes doc3{0%,59.50%{opacity:0}60.00%,76.00%{opacity:1}76.50%,100%{opacity:0}}
+@keyframes on4{0%,79.50%{opacity:0}81.00%,92.00%{opacity:1}94.00%,100%{opacity:0}}
+@keyframes doc4{0%,79.50%{opacity:0}80.00%,96.00%{opacity:1}96.50%,100%{opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#card)">
+<rect width="1200" height="470" fill="url(#bg)"/>
+<rect width="1200" height="470" fill="url(#glow)"/>
+<text class="sans" x="40" y="54" font-size="26" font-weight="800" fill="#eef1fb">Where my code runs in the business</text>
+<text class="sans" x="40" y="82" font-size="15.5" fill="#aab3d6">Every station is a step I have automated in a live NetSuite account.</text>
+<circle cx="48" cy="132" r="7" fill="#4fc1c6"/><text class="sans" x="64" y="138" font-size="17" font-weight="700" fill="#eef1fb">Order to Cash</text>
+<rect x="130" y="187" width="940" height="6" rx="3" fill="#4fc1c6" opacity=".25"/>
+<rect class="fill" style="animation-delay:0.0s" x="130" y="187" width="940" height="6" rx="3" fill="#4fc1c6"/>
+<circle style="animation:on0 12.0s linear infinite;animation-delay:0.0s;opacity:0" cx="130" cy="190" r="30" fill="#4fc1c6" fill-opacity=".22"/>
+<circle cx="130" cy="190" r="17" fill="#0b1433" stroke="#4fc1c6" stroke-width="6"/><circle cx="130" cy="190" r="5" fill="#4fc1c6"/>
+<text class="sans" x="130" y="238" text-anchor="middle" font-size="16" font-weight="700" fill="#eef1fb">Opportunity</text>
+<text class="sans" x="130" y="258" text-anchor="middle" font-size="13.5" fill="#aab3d6">pulled from Salesforce</text>
+<circle style="animation:on1 12.0s linear infinite;animation-delay:0.0s;opacity:0" cx="365" cy="190" r="30" fill="#4fc1c6" fill-opacity=".22"/>
+<circle cx="365" cy="190" r="17" fill="#0b1433" stroke="#4fc1c6" stroke-width="6"/><circle cx="365" cy="190" r="5" fill="#4fc1c6"/>
+<text class="sans" x="365" y="238" text-anchor="middle" font-size="16" font-weight="700" fill="#eef1fb">Sales Order</text>
+<text class="sans" x="365" y="258" text-anchor="middle" font-size="13.5" fill="#aab3d6">RESTlet + Map/Reduce</text>
+<circle style="animation:on2 12.0s linear infinite;animation-delay:0.0s;opacity:0" cx="600" cy="190" r="30" fill="#4fc1c6" fill-opacity=".22"/>
+<circle cx="600" cy="190" r="17" fill="#0b1433" stroke="#4fc1c6" stroke-width="6"/><circle cx="600" cy="190" r="5" fill="#4fc1c6"/>
+<text class="sans" x="600" y="238" text-anchor="middle" font-size="16" font-weight="700" fill="#eef1fb">Fulfillment</text>
+<text class="sans" x="600" y="258" text-anchor="middle" font-size="13.5" fill="#aab3d6">linked to the sale</text>
+<circle style="animation:on3 12.0s linear infinite;animation-delay:0.0s;opacity:0" cx="835" cy="190" r="30" fill="#4fc1c6" fill-opacity=".22"/>
+<circle cx="835" cy="190" r="17" fill="#0b1433" stroke="#4fc1c6" stroke-width="6"/><circle cx="835" cy="190" r="5" fill="#4fc1c6"/>
+<text class="sans" x="835" y="238" text-anchor="middle" font-size="16" font-weight="700" fill="#eef1fb">Invoice</text>
+<text class="sans" x="835" y="258" text-anchor="middle" font-size="13.5" fill="#aab3d6">IRN · PINT AE e-invoice</text>
+<circle style="animation:on4 12.0s linear infinite;animation-delay:0.0s;opacity:0" cx="1070" cy="190" r="30" fill="#4fc1c6" fill-opacity=".22"/>
+<circle cx="1070" cy="190" r="17" fill="#0b1433" stroke="#4fc1c6" stroke-width="6"/><circle cx="1070" cy="190" r="5" fill="#4fc1c6"/>
+<text class="sans" x="1070" y="238" text-anchor="middle" font-size="16" font-weight="700" fill="#eef1fb">Payment</text>
+<text class="sans" x="1070" y="258" text-anchor="middle" font-size="13.5" fill="#aab3d6">short-pay journal entries</text>
+<g class="tok" style="animation-delay:0.0s">
+<rect x="84" y="132" width="92" height="26" rx="7" fill="#4fc1c6"/>
+<path d="M124,158 l6,7 l6,-7 z" fill="#4fc1c6"/>
+<text class="mono" style="animation:doc0 12.0s linear infinite;animation-delay:0.0s;opacity:0" x="130" y="150" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b1433">OPP-2291</text>
+<text class="mono" style="animation:doc1 12.0s linear infinite;animation-delay:0.0s;opacity:0" x="130" y="150" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b1433">SO-1042</text>
+<text class="mono" style="animation:doc2 12.0s linear infinite;animation-delay:0.0s;opacity:0" x="130" y="150" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b1433">IF-0388</text>
+<text class="mono" style="animation:doc3 12.0s linear infinite;animation-delay:0.0s;opacity:0" x="130" y="150" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b1433">INV-7710</text>
+<text class="mono" style="animation:doc4 12.0s linear infinite;animation-delay:0.0s;opacity:0" x="130" y="150" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b1433">PMT-0215</text>
+</g>
+<circle cx="48" cy="302" r="7" fill="#f7e463"/><text class="sans" x="64" y="308" font-size="17" font-weight="700" fill="#eef1fb">Procure to Pay</text>
+<rect x="130" y="357" width="940" height="6" rx="3" fill="#f7e463" opacity=".25"/>
+<rect class="fill" style="animation-delay:-6.0s" x="130" y="357" width="940" height="6" rx="3" fill="#f7e463"/>
+<circle style="animation:on0 12.0s linear infinite;animation-delay:-6.0s;opacity:0" cx="130" cy="360" r="30" fill="#f7e463" fill-opacity=".22"/>
+<circle cx="130" cy="360" r="17" fill="#0b1433" stroke="#f7e463" stroke-width="6"/><circle cx="130" cy="360" r="5" fill="#f7e463"/>
+<text class="sans" x="130" y="408" text-anchor="middle" font-size="16" font-weight="700" fill="#eef1fb">Requisition</text>
+<text class="sans" x="130" y="428" text-anchor="middle" font-size="13.5" fill="#aab3d6">custom PR module</text>
+<circle style="animation:on1 12.0s linear infinite;animation-delay:-6.0s;opacity:0" cx="365" cy="360" r="30" fill="#f7e463" fill-opacity=".22"/>
+<circle cx="365" cy="360" r="17" fill="#0b1433" stroke="#f7e463" stroke-width="6"/><circle cx="365" cy="360" r="5" fill="#f7e463"/>
+<text class="sans" x="365" y="408" text-anchor="middle" font-size="16" font-weight="700" fill="#eef1fb">Approval</text>
+<text class="sans" x="365" y="428" text-anchor="middle" font-size="13.5" fill="#aab3d6">one-time email link</text>
+<circle style="animation:on2 12.0s linear infinite;animation-delay:-6.0s;opacity:0" cx="600" cy="360" r="30" fill="#f7e463" fill-opacity=".22"/>
+<circle cx="600" cy="360" r="17" fill="#0b1433" stroke="#f7e463" stroke-width="6"/><circle cx="600" cy="360" r="5" fill="#f7e463"/>
+<text class="sans" x="600" y="408" text-anchor="middle" font-size="16" font-weight="700" fill="#eef1fb">Purchase Order</text>
+<text class="sans" x="600" y="428" text-anchor="middle" font-size="13.5" fill="#aab3d6">created on approval</text>
+<circle style="animation:on3 12.0s linear infinite;animation-delay:-6.0s;opacity:0" cx="835" cy="360" r="30" fill="#f7e463" fill-opacity=".22"/>
+<circle cx="835" cy="360" r="17" fill="#0b1433" stroke="#f7e463" stroke-width="6"/><circle cx="835" cy="360" r="5" fill="#f7e463"/>
+<text class="sans" x="835" y="408" text-anchor="middle" font-size="16" font-weight="700" fill="#eef1fb">Item Receipt</text>
+<text class="sans" x="835" y="428" text-anchor="middle" font-size="13.5" fill="#aab3d6">converted from the PO</text>
+<circle style="animation:on4 12.0s linear infinite;animation-delay:-6.0s;opacity:0" cx="1070" cy="360" r="30" fill="#f7e463" fill-opacity=".22"/>
+<circle cx="1070" cy="360" r="17" fill="#0b1433" stroke="#f7e463" stroke-width="6"/><circle cx="1070" cy="360" r="5" fill="#f7e463"/>
+<text class="sans" x="1070" y="408" text-anchor="middle" font-size="16" font-weight="700" fill="#eef1fb">Vendor Bill</text>
+<text class="sans" x="1070" y="428" text-anchor="middle" font-size="13.5" fill="#aab3d6">matched to GSTR-2B</text>
+<g class="tok" style="animation-delay:-6.0s">
+<rect x="84" y="302" width="92" height="26" rx="7" fill="#f7e463"/>
+<path d="M124,328 l6,7 l6,-7 z" fill="#f7e463"/>
+<text class="mono" style="animation:doc0 12.0s linear infinite;animation-delay:-6.0s;opacity:0" x="130" y="320" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b1433">PR-0560</text>
+<text class="mono" style="animation:doc1 12.0s linear infinite;animation-delay:-6.0s;opacity:0" x="130" y="320" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b1433">APR-0560</text>
+<text class="mono" style="animation:doc2 12.0s linear infinite;animation-delay:-6.0s;opacity:0" x="130" y="320" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b1433">PO-3127</text>
+<text class="mono" style="animation:doc3 12.0s linear infinite;animation-delay:-6.0s;opacity:0" x="130" y="320" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b1433">IR-0904</text>
+<text class="mono" style="animation:doc4 12.0s linear infinite;animation-delay:-6.0s;opacity:0" x="130" y="320" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b1433">VB-2218</text>
+</g>
+<rect y="465" width="1200" height="5" fill="url(#bar)"/>
+</g>
+</svg>
