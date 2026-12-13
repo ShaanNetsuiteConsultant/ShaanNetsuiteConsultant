@@ -11,6 +11,12 @@
 
 <img src="./stats.svg" width="100%" alt="4+ years on Oracle NetSuite, 7 production projects, 4 Oracle NetSuite certifications, e-invoicing in India and the UAE">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShaanNetsuiteConsultant/ShaanNetsuiteConsultant/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShaanNetsuiteConsultant/ShaanNetsuiteConsultant/output/github-snake.svg">
+  <img src="https://raw.githubusercontent.com/ShaanNetsuiteConsultant/ShaanNetsuiteConsultant/output/github-snake.svg" width="100%" alt="Snake animation drawn from my real GitHub contribution graph, updated daily">
+</picture>
+
 ### About me
 
 I implement NetSuite and build customizations and integrations that take manual steps out of **Order-to-Cash**, **Procure-to-Pay** and **Record-to-Report** and keep companies **tax compliant**. I work as an Associate Consultant in an Oracle NetSuite practice in Gurugram, India, taking work from BRD to solution design, SuiteScript build, SDF deployment, UAT and go-live.
